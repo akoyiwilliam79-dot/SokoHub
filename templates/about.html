@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    {% load static %}
+
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+
+<link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.min.css' %}">
+<script src="{% static 'bootstrap/js/bootstrap.min.js'%}"></script>
+
+
+
+
+</head>
+<body>
+    <h1>About sokohub</h1>
+    <a href="{% url 'home' %}" class="btn btn-light">Home</a>
+<a href="{% url 'about' %}">Services</a>
+<a href="{% url 'contact' %}">Contact</a>
+
+
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus vitae illo vel recusandae, labore libero id molestiae distinctio necessitatibus error numquam pariatur, dolorem quae eos, dignissimos voluptatibus nemo earum repellat?
+Esse at odio cupiditate quo! Quos consequuntur ipsa tempore quaerat numquam laboriosam molestias impedit sit. Nam atque alias debitis tenetur modi. Voluptas tempore dolorem eaque velit dolore non excepturi nam?</p>
+
+<table>
+<tr>
+<th colspan="2">name</th>
+<th>age</th>
+<th>gender</th>
+
+</tr>
+
+<tr>
+    <td>William</td>
+    <td>Akoyi</td>
+    <td>19</td>
+    <td>male</td>
+</tr>
+
+<tr>
+
+    <td>Rose</td>
+    <td>Makokha</td>
+    <td>5</td>
+    <td>female</td>
+</tr>
+
+<tr>
+
+    <td>jane</td>
+    <td>Ayoti</td>
+    <td>29</td>
+    <td>female</td>
+</tr>
+
+<tr>
+
+    <td>Gabriel</td>
+    <td>Dollan</td>
+    <td>12</td>
+    <td>male</td>
+</tr>
+</table>
+
+
+
+
+
+
+</body>
+</html>
